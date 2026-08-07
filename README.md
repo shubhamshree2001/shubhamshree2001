@@ -1,21 +1,19 @@
 <div align="center">
 
-# Hi 👋, I'm Shubham Agrawal
+# Hi 👋 I'm **Shubham Shree**
 
 ### Software Engineer • Flutter • React • Node.js
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=3500&pause=1000&color=3B82F6&center=true&vCenter=true&width=850&lines=Software+Engineer;Flutter+Developer;React+Developer;Node.js+Developer;Building+Scalable+Applications;Clean+Architecture+Advocate;Always+Learning+Something+New+🚀" />
-
-Building scalable, high-performance applications with a passion for **Product Engineering**, **Clean Architecture**, **Performance Optimization**, and **Exceptional User Experiences**.
+**Building scalable mobile and web applications with a focus on Product Engineering, Clean Architecture, Performance, and User Experience.**
 
 <p>
-<a href="https://shubham-shree.netlify.app/" target="_blank">
+<a href="https://shubham-shree.netlify.app/">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/in/shubhamshree01/" target="_blank">
+<a href="https://www.linkedin.com/in/shubhamshree01/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://buildwithshubham.medium.com/" target="_blank">
+<a href="https://buildwithshubham.medium.com/">
 <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/>
 </a>
 </p>
@@ -26,47 +24,52 @@ Building scalable, high-performance applications with a passion for **Product En
 
 ---
 
-# 👨‍💻 About Me
+## 👨‍💻 About Me
 
-I'm a **Software Engineer with 4+ years of experience** building scalable applications across **mobile**, **frontend**, and **backend** technologies.
+I'm a **Software Engineer with 4+ years of experience** building production-grade applications across **Flutter**, **React**, and **Node.js**.
 
-My primary expertise is in **Flutter**, complemented by experience building **React** dashboards and **Node.js** backend services. I enjoy transforming complex product ideas into reliable, production-ready software with clean architecture and intuitive user experiences.
+My work focuses on building scalable products, interactive maps, environmental intelligence solutions, analytics dashboards, and backend services while emphasizing clean architecture, maintainable code, and performance.
 
-### Areas of Expertise
+### What I Enjoy Building
 
-- 📱 Cross-platform Mobile Development
-- 🌍 Environmental Intelligence
-- 🗺 Interactive Maps & Geospatial Features
+- 📱 Cross-platform Mobile Applications
+- 🌍 Environmental Intelligence Platforms
+- 🗺️ Interactive Maps & Geospatial Experiences
 - 📊 Analytics Dashboards
-- ⚡ Performance Optimization
+- ⚡ High Performance Applications
 - 🔗 API Integrations
 - 🧩 Product Engineering
 
 ---
 
-# 🚀 Tech Stack
+## 🚀 Tech Stack
 
 ### Languages
+
 <p>
 <img src="https://skillicons.dev/icons?i=dart,ts,js,cpp"/>
 </p>
 
 ### Mobile
+
 <p>
 <img src="https://skillicons.dev/icons?i=flutter,android"/>
 </p>
 
 ### Frontend
+
 <p>
 <img src="https://skillicons.dev/icons?i=react,html,css"/>
 </p>
 
 ### Backend
+
 <p>
 <img src="https://skillicons.dev/icons?i=nodejs,express"/>
 </p>
 
 ### Database & APIs
+
 <p>
 <img src="https://skillicons.dev/icons?i=firebase"/>
 <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white"/>
@@ -74,26 +77,27 @@ My primary expertise is in **Flutter**, complemented by experience building **Re
 </p>
 
 ### Tools
+
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,postman,vscode"/>
 </p>
 
 ---
 
-# 💼 Experience Highlights
+## 💼 Experience Highlights
 
-- 🚀 4+ years building production-grade software
-- 📱 Flutter application development for Android & iOS
-- 🌍 Features around Air Quality, Weather, and Pollen intelligence
-- 🗺 Interactive maps, routing experiences, and geospatial visualizations
-- 📊 React & TypeScript dashboards with API-driven data
-- ⚙️ Backend services using Node.js & Express
-- 🏗 Clean architecture and reusable components
-- 🤝 Cross-functional collaboration with Product, Design & Engineering
+- 🚀 4+ years of professional software engineering experience
+- 📱 Developed production Flutter applications for Android & iOS
+- 🌍 Built features around Air Quality, Weather & Pollen intelligence
+- 🗺️ Developed interactive maps, routing and geospatial visualizations
+- 📊 Built React dashboards with TypeScript and API integrations
+- ⚙️ Developed backend services using Node.js & Express
+- 🏗️ Strong advocate of Clean Architecture and reusable components
+- 🤝 Worked closely with Product, Design and Engineering teams
 
 ---
 
-# 📈 GitHub Analytics
+## 📈 GitHub Stats
 
 <p align="center">
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=shubhamshree2001&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
@@ -102,7 +106,7 @@ My primary expertise is in **Flutter**, complemented by experience building **Re
 
 ---
 
-# 🔥 GitHub Streak
+## 🔥 GitHub Streak
 
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=shubhamshree2001&theme=tokyonight&hide_border=true"/>
@@ -110,62 +114,18 @@ My primary expertise is in **Flutter**, complemented by experience building **Re
 
 ---
 
-# 📊 Contribution Graph
+## 🌱 Currently Building
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shubhamshree2001&theme=tokyo-night&hide_border=true"/>
-</p>
-
----
-
-# 🏆 GitHub Achievements
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=shubhamshree2001&theme=tokyonight&no-frame=true&margin-w=15&margin-h=15&row=2&column=4"/>
-</p>
-
----
-
-# 🌱 Currently Exploring
-
+- 📱 Scalable Flutter Applications
+- ⚛️ React & TypeScript Interfaces
+- ⚙️ Backend APIs with Node.js
 - ☁️ Cloud & DevOps
-- 🏗 System Design
-- ⚡ Scalable Backend Architectures
-- 🚀 AI-assisted Development
-- 🔍 Performance Engineering
-
----
-
-# ✍️ Latest Articles
-
-<!-- BLOG-POST-LIST:START -->
-Stay tuned! My latest Medium articles will appear here automatically.
-<!-- BLOG-POST-LIST:END -->
-
-📖 **Medium**
-
-https://buildwithshubham.medium.com/
-
----
-
-# 🤝 Let's Connect
-
-<p align="center">
-
-<a href="https://shubham-shree.netlify.app/">Portfolio</a>
-&nbsp;•&nbsp;
-<a href="https://www.linkedin.com/in/shubhamshree01/">LinkedIn</a>
-&nbsp;•&nbsp;
-<a href="https://buildwithshubham.medium.com/">Medium</a>
-
-</p>
+- 🏗️ System Design
 
 ---
 
 <div align="center">
 
 ### ⭐ Building software that solves real-world problems through thoughtful engineering.
-
-If you find my work interesting, feel free to connect or explore my repositories.
 
 </div>
