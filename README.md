@@ -1,20 +1,23 @@
 <div align="center">
 
-# Hi 👋 I'm **Shubham Shree**
+# Hi there 👋 I'm Shubham Shree
 
 ### Software Engineer • Flutter • React • Node.js
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Software+Engineer;Flutter+Developer;React+Developer;Node.js+Developer;Building+Scalable+Applications;Clean+Architecture+Enthusiast;Always+Learning+🚀" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&lines=Software+Engineer;Flutter+Developer;React+Developer;Node.js+Developer;Building+Scalable+Applications;Product+Engineering+Enthusiast" alt="Typing SVG" />
 
-Building scalable applications with a focus on **Product Engineering, Clean Architecture, Performance Optimization, and User Experience.**
+Building scalable, high-performance applications with a passion for **Product Engineering, Clean Architecture, Performance Optimization, and Exceptional User Experiences**.
 
 <p>
-<a href="https://shubham-shree.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/shubhamshree01/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://buildwithshubham.medium.com/"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
 </p>
 
-![](https://komarev.com/ghpvc/?username=shubhamshree2001&style=for-the-badge)
+<img src="https://komarev.com/ghpvc/?username=shubhamshree2001&style=for-the-badge&color=0e75b6"/>
 
 </div>
 
@@ -22,43 +25,66 @@ Building scalable applications with a focus on **Product Engineering, Clean Arch
 
 # 👨‍💻 About Me
 
-I'm a **Software Engineer with 4+ years of experience** building scalable mobile, web and backend applications.
+🚀 Software Engineer with **4+ years of experience** developing scalable applications across mobile, frontend, and backend technologies.
 
-My expertise includes **Flutter**, **React**, **TypeScript**, **Node.js**, **Express**, **Firebase**, **GraphQL**, and **Clean Architecture**.
+I enjoy turning product ideas into production-ready software by combining thoughtful engineering, clean architecture, and intuitive user experiences. I have worked on environmental intelligence products involving **AQI, Weather, Pollen, Interactive Maps, Route Planning, Analytics, and Real-time Data Visualization**.
 
-I enjoy building products from idea to production with a strong focus on performance, maintainability and user experience.
+### 💡 What I enjoy building
+
+* 📱 Cross-platform mobile applications
+* ⚛️ Modern React web applications
+* 🌍 Interactive maps & geospatial experiences
+* 📊 Data visualization dashboards
+* 🚀 Scalable backend APIs
+* 🏗 Clean, maintainable architectures
+
+---
+
+# 💼 Professional Experience
+
+### Software Engineer
+
+* 📱 Developed production-ready Flutter applications for Android & iOS.
+* 🌍 Built environmental intelligence features around Air Quality, Weather and Pollen.
+* 🗺 Developed interactive maps, heatmaps, route planning and dynamic navigation experiences.
+* 📊 Built React dashboards with API-driven visualizations and forecasting insights.
+* ⚙️ Contributed to backend API development using Node.js & Express.
+* 🤝 Worked closely with Product, Design and Engineering teams to deliver customer-focused features.
 
 ---
 
 # 🚀 Tech Stack
 
-## Mobile
+### Mobile
 
 <p>
 <img src="https://skillicons.dev/icons?i=flutter,dart,android,apple"/>
 </p>
 
-## Frontend
+### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,ts,js,html,css"/>
+<img src="https://skillicons.dev/icons?i=react,ts,html,css,js"/>
 </p>
 
-## Backend
+### Backend
 
 <p>
 <img src="https://skillicons.dev/icons?i=nodejs,express"/>
 </p>
 
-## Database & APIs
+### Database & Cloud
 
 <p>
 <img src="https://skillicons.dev/icons?i=firebase"/>
-<img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hasura-1EB4D4?style=flat-square&logo=hasura&logoColor=white"/>
 </p>
 
-## Tools
+<p>
+<img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hasura-1EB4D4?style=for-the-badge&logo=hasura&logoColor=white"/>
+</p>
+
+### Tools & Technologies
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,postman,vscode"/>
@@ -66,98 +92,126 @@ I enjoy building products from idea to production with a strong focus on perform
 
 ---
 
-# 🌍 Highlights
+# 🌟 What I've Worked On
 
-- 📱 Cross-platform Mobile Apps
-- 🌍 Environmental Intelligence Platforms
-- 🗺️ Interactive Maps & Route Planning
-- 📊 Analytics Dashboards
-- ⚡ Performance Optimization
-- 🔥 Firebase Integrations
-- 🔐 Authentication & APIs
-- 🧩 Clean Architecture
-- 🚀 CI/CD Workflows
+### 🌍 Environmental Intelligence Platform
+
+* Air Quality Monitoring
+* Weather Forecasting
+* Pollen Tracking
+* Interactive Maps
+* Route Planning
+* Heatmaps
+* Dynamic Links
+* Favorites Management
+* Smart Notifications
 
 ---
 
-# 📊 GitHub Statistics
+### 📊 Analytics Dashboard
 
-<p align="center">
+* React
+* TypeScript
+* Responsive UI
+* Interactive Charts
+* API Integration
+* Performance Optimization
+
+---
+
+### ⚙️ Backend Services
+
+* Node.js
+* Express.js
+* GraphQL
+* REST APIs
+* Authentication
+* API Integration
+
+---
+
+# 📈 GitHub Statistics
+
+<div align="center">
+
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=shubhamshree2001&show_icons=true&theme=tokyonight&hide_border=true"/>
+
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamshree2001&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
+
+</div>
 
 ---
 
 # 🔥 GitHub Streak
 
-<p align="center">
+<div align="center">
+
 <img src="https://streak-stats.demolab.com?user=shubhamshree2001&theme=tokyonight&hide_border=true"/>
-</p>
+
+</div>
 
 ---
 
-# 📈 Contribution Graph
+# 📊 Contribution Graph
 
-<p align="center">
+<div align="center">
+
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=shubhamshree2001&theme=tokyo-night&hide_border=true"/>
-</p>
+
+</div>
 
 ---
 
 # 🏆 GitHub Trophies
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=shubhamshree2001&theme=tokyonight&no-frame=true&row=2&column=4"/>
-</p>
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=shubhamshree2001&theme=tokyonight&margin-w=15&margin-h=15&no-frame=true&row=2&column=4"/>
+
+</div>
 
 ---
 
 # 🐍 Contribution Snake
 
-> Configure the Platane/snk GitHub Action to generate this automatically.
+> After configuring the GitHub Action, replace the image below with the generated snake SVG.
 
-<p align="center">
+<div align="center">
 
 ![Snake animation](https://raw.githubusercontent.com/shubhamshree2001/shubhamshree2001/output/github-contribution-grid-snake.svg)
+
+</div>
+
+---
+
+# 🎯 Currently Learning
+
+* 🏗 System Design
+* ☁️ Cloud Architecture
+* ⚙️ Backend Scalability
+* 🚀 DevOps & CI/CD
+* 🌐 Distributed Systems
+
+---
+
+# 📫 Connect With Me
+
+<p align="left">
+
+💼 LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
+
+📧 Email: YOUR_EMAIL
+
+🌐 Portfolio: Coming Soon
 
 </p>
 
 ---
 
-# 📝 Latest Articles
-
-<!-- BLOG-POST-LIST:START -->
-- Latest Medium articles will appear here automatically after configuring the workflow.
-<!-- BLOG-POST-LIST:END -->
-
-Visit: https://buildwithshubham.medium.com/
-
----
-
-# 🌱 Current Focus
-
-- Flutter Architecture
-- React & TypeScript
-- Backend Engineering
-- System Design
-- DevOps & CI/CD
-- Distributed Systems
-
----
-
-# 🤝 Connect
-
-- 🌐 Portfolio: https://shubham-shree.netlify.app/
-- 💼 LinkedIn: https://www.linkedin.com/in/shubhamshree01/
-- ✍️ Medium: https://buildwithshubham.medium.com/
-
----
-
 <div align="center">
 
-### ⭐ Building products that solve real-world problems through clean code.
+### ⭐ *"Building products that solve real-world problems through clean code and thoughtful engineering."*
 
-Thanks for visiting my profile!
+Thanks for stopping by! Feel free to explore my repositories and connect with me.
 
 </div>
