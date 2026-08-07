@@ -1,23 +1,31 @@
+```md
 <div align="center">
 
-# Hi there 👋 I'm Shubham Shree
+# Hi 👋, I'm Shubham Agrawal
 
 ### Software Engineer • Flutter • React • Node.js
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&lines=Software+Engineer;Flutter+Developer;React+Developer;Node.js+Developer;Building+Scalable+Applications;Product+Engineering+Enthusiast" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Software+Engineer;Flutter+Developer;React+Developer;Node.js+Developer;Product+Engineering;Building+Scalable+Applications" />
 
-Building scalable, high-performance applications with a passion for **Product Engineering, Clean Architecture, Performance Optimization, and Exceptional User Experiences**.
+Building scalable mobile and web applications with a strong focus on **Clean Architecture**, **Performance**, and **Great User Experience**.
 
 <p>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+
+<a href="https://shubham-shree.netlify.app">
+<img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel"/>
+</a>
+
+<a href="https://www.linkedin.com/in/shubhamshree01/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://buildwithshubham.medium.com/">
+<img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium"/>
+</a>
+
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=shubhamshree2001&style=for-the-badge&color=0e75b6"/>
+![](https://komarev.com/ghpvc/?username=shubhamshree2001&style=for-the-badge)
 
 </div>
 
@@ -25,31 +33,18 @@ Building scalable, high-performance applications with a passion for **Product En
 
 # 👨‍💻 About Me
 
-🚀 Software Engineer with **4+ years of experience** developing scalable applications across mobile, frontend, and backend technologies.
+I'm a **Software Engineer with 4+ years of experience** building production-grade applications across **mobile**, **frontend**, and **backend** technologies.
 
-I enjoy turning product ideas into production-ready software by combining thoughtful engineering, clean architecture, and intuitive user experiences. I have worked on environmental intelligence products involving **AQI, Weather, Pollen, Interactive Maps, Route Planning, Analytics, and Real-time Data Visualization**.
+My expertise lies in developing scalable Flutter applications while also contributing to React dashboards and backend APIs using Node.js. I enjoy solving real-world engineering problems through clean architecture, maintainable code, and thoughtful user experiences.
 
-### 💡 What I enjoy building
+### What I work on
 
-* 📱 Cross-platform mobile applications
-* ⚛️ Modern React web applications
-* 🌍 Interactive maps & geospatial experiences
-* 📊 Data visualization dashboards
-* 🚀 Scalable backend APIs
-* 🏗 Clean, maintainable architectures
-
----
-
-# 💼 Professional Experience
-
-### Software Engineer
-
-* 📱 Developed production-ready Flutter applications for Android & iOS.
-* 🌍 Built environmental intelligence features around Air Quality, Weather and Pollen.
-* 🗺 Developed interactive maps, heatmaps, route planning and dynamic navigation experiences.
-* 📊 Built React dashboards with API-driven visualizations and forecasting insights.
-* ⚙️ Contributed to backend API development using Node.js & Express.
-* 🤝 Worked closely with Product, Design and Engineering teams to deliver customer-focused features.
+- 📱 Cross-platform Mobile Applications
+- 🌍 Environmental Intelligence Products
+- 🗺 Interactive Maps & Geospatial Features
+- 📊 Analytics Dashboards
+- ⚡ Performance Optimization
+- 🧩 Product Engineering
 
 ---
 
@@ -58,151 +53,140 @@ I enjoy turning product ideas into production-ready software by combining though
 ### Mobile
 
 <p>
+
 <img src="https://skillicons.dev/icons?i=flutter,dart,android,apple"/>
+
 </p>
 
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,ts,html,css,js"/>
+
+<img src="https://skillicons.dev/icons?i=react,ts,js,html,css"/>
+
 </p>
 
 ### Backend
 
 <p>
+
 <img src="https://skillicons.dev/icons?i=nodejs,express"/>
+
 </p>
 
-### Database & Cloud
+### Database & APIs
 
 <p>
+
 <img src="https://skillicons.dev/icons?i=firebase"/>
+
+<img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql"/>
+
+<img src="https://img.shields.io/badge/Hasura-1EB4D4?style=flat-square&logo=hasura"/>
+
 </p>
 
-<p>
-<img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hasura-1EB4D4?style=for-the-badge&logo=hasura&logoColor=white"/>
-</p>
-
-### Tools & Technologies
+### Tools
 
 <p>
+
 <img src="https://skillicons.dev/icons?i=git,github,postman,vscode"/>
+
 </p>
 
 ---
 
-# 🌟 What I've Worked On
+# 💼 Professional Highlights
 
-### 🌍 Environmental Intelligence Platform
-
-* Air Quality Monitoring
-* Weather Forecasting
-* Pollen Tracking
-* Interactive Maps
-* Route Planning
-* Heatmaps
-* Dynamic Links
-* Favorites Management
-* Smart Notifications
+- 🚀 4+ years of software engineering experience
+- 📱 Built production Flutter applications for Android & iOS
+- 🌍 Developed AQI, Weather & Pollen intelligence features
+- 🗺 Built interactive maps with routing & heatmaps
+- 📊 Delivered analytics dashboards using React & TypeScript
+- ⚙️ Developed backend APIs using Node.js & Express
+- 🤝 Collaborated closely with Product, Design & Engineering teams
 
 ---
 
-### 📊 Analytics Dashboard
+# 📈 GitHub Stats
 
-* React
-* TypeScript
-* Responsive UI
-* Interactive Charts
-* API Integration
-* Performance Optimization
-
----
-
-### ⚙️ Backend Services
-
-* Node.js
-* Express.js
-* GraphQL
-* REST APIs
-* Authentication
-* API Integration
-
----
-
-# 📈 GitHub Statistics
-
-<div align="center">
+<p align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=shubhamshree2001&show_icons=true&theme=tokyonight&hide_border=true"/>
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamshree2001&layout=compact&theme=tokyonight&hide_border=true"/>
 
-</div>
+</p>
 
 ---
 
 # 🔥 GitHub Streak
 
-<div align="center">
+<p align="center">
 
 <img src="https://streak-stats.demolab.com?user=shubhamshree2001&theme=tokyonight&hide_border=true"/>
 
-</div>
+</p>
 
 ---
 
 # 📊 Contribution Graph
 
-<div align="center">
+<p align="center">
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=shubhamshree2001&theme=tokyo-night&hide_border=true"/>
 
-</div>
+</p>
 
 ---
 
-# 🏆 GitHub Trophies
+# 🏆 GitHub Achievements
 
-<div align="center">
+<p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=shubhamshree2001&theme=tokyonight&margin-w=15&margin-h=15&no-frame=true&row=2&column=4"/>
+<img src="https://github-profile-trophy.vercel.app/?username=shubhamshree2001&theme=tokyonight&no-frame=true&row=2&column=4"/>
 
-</div>
-
----
-
-# 🐍 Contribution Snake
-
-> After configuring the GitHub Action, replace the image below with the generated snake SVG.
-
-<div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/shubhamshree2001/shubhamshree2001/output/github-contribution-grid-snake.svg)
-
-</div>
+</p>
 
 ---
 
-# 🎯 Currently Learning
+# 🌱 Currently Exploring
 
-* 🏗 System Design
-* ☁️ Cloud Architecture
-* ⚙️ Backend Scalability
-* 🚀 DevOps & CI/CD
-* 🌐 Distributed Systems
+- ☁️ Cloud & DevOps
+- 🏗 System Design
+- ⚡ Backend Scalability
+- 🧠 Distributed Systems
+- 🚀 AI-assisted Development
 
 ---
 
-# 📫 Connect With Me
+# 📝 Latest Articles
 
-<p align="left">
+<!-- BLOG-POST-LIST:START -->
+Coming soon...
+<!-- BLOG-POST-LIST:END -->
 
-💼 LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
+📝 **Medium**
 
-📧 Email: YOUR_EMAIL
+https://buildwithshubham.medium.com/
 
-🌐 Portfolio: Coming Soon
+---
+
+# 🤝 Connect With Me
+
+<p>
+
+🌐 Portfolio
+
+https://shubham-shree.netlify.app/
+
+💼 LinkedIn
+
+https://www.linkedin.com/in/shubhamshree01/
+
+📝 Medium
+
+https://buildwithshubham.medium.com/
 
 </p>
 
@@ -210,8 +194,9 @@ I enjoy turning product ideas into production-ready software by combining though
 
 <div align="center">
 
-### ⭐ *"Building products that solve real-world problems through clean code and thoughtful engineering."*
+### ⭐ *Building products that create real-world impact.*
 
-Thanks for stopping by! Feel free to explore my repositories and connect with me.
+If you like my work, consider ⭐ starring a repository or connecting with me.
 
 </div>
+```
