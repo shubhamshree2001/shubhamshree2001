@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋 I'm **Shubham Shree**
+# Hi 👋 I'm **Shubham Agrawal**
 
 ### Software Engineer • Flutter • React • Node.js
 
@@ -97,14 +97,6 @@ My work focuses on building scalable products, interactive maps, environmental i
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=shubhamshree2001&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamshree2001&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
----
 
 ## 🔥 GitHub Streak
 
