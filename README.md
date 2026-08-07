@@ -18,7 +18,6 @@
 </a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=shubhamshree2001&style=for-the-badge&color=2563EB"/>
 
 </div>
 
