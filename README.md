@@ -7,7 +7,7 @@
 **Building scalable mobile and web applications with a focus on Product Engineering, Clean Architecture, Performance, and User Experience.**
 
 <p>
-<a href="https://shubham-shree.netlify.app/">
+<a href="https://shubham-agrawal-dev.netlify.app/">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/shubhamshree01/">
